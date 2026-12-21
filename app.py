@@ -8,7 +8,7 @@ import pymysql
 
 #memberi tau modul utama
 app = Flask(__name__)
-app.secret_key = 'QhR{s#1a?AvS@5D)9}]5^lUuM.AK]s()`c2LzaQS8Q^"&=pHnPMU4c38MHaZ}9JF0'
+app.secret_key = 
 
 # Fungsi untuk membuat koneksi ke MySQL XAMPP
 def get_db_connection():

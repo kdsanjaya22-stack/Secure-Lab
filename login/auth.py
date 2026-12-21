@@ -153,7 +153,7 @@ def login_lock_calculation(locklevel) :
     duration = lock_durations[locklevel]  
     return duration
 
-def lock 
+def lock  
 # def hasil_database(username,password) :
 #     if validasi_login(username,password) == "True" :
 #         hasil = get_user_by_username_password(username,password) 
