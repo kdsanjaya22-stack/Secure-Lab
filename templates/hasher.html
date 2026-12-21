@@ -1,0 +1,49 @@
+{% extends 'base.html' %} {% block title %} Dashboard | SecureLab {% endblock %}
+{% block content %}
+<div class="mb-4">
+    <h1>Hasher</h1>
+    <p class="text-secondary">mengkonversi password menjasi SHA_256</p>
+</div>
+
+<div class="card p-4">
+
+    <h5 class="mb-3">Enter Your Text</h5>
+
+    <form action="/" method="post">
+
+        <input type="hidden" name="action" value="hasher">
+
+        <div class="mb-3">
+            <label class="form-label">Masukkan Password</label>
+
+            <input
+                type="text"
+                name="password"
+                class="form-control"
+                placeholder="Enter text to hash..."
+            >
+        </div>
+
+        <button type="submit" class="btn btn-dark">
+            Generate Hash
+        </button>
+
+    </form>
+
+</div>
+
+<div class="card p-4 mt-4">
+
+    <h5 class="mb-3">Hash Result</h5>
+
+    <p class="text-secondary mb-2">SHA-256 Hash:</p>
+
+    <div class="bg-body-secondary p-3 rounded">
+        <code class="text-break">{{ hasher }}</code>
+    </div>
+
+</div>
+
+
+</form>
+{% endblock %}

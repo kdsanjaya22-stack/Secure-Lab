@@ -1,0 +1,46 @@
+{% extends 'base.html' %} {% block title %} Dashboard | SecureLab {% endblock %}
+{% block content %}
+<div class="mb-4">
+    <h1>Password Analyzer</h1>
+    <p class="text-secondary">mengecek keamaan password anda</p>
+</div>
+
+<div class="card p-4">
+
+    <h5 class="mb-3">Enter Your Password</h5>
+
+    <form action="/" method="post">
+
+        <input type="hidden" name="action" value="strenght">
+
+        <div class="mb-3">
+            <label class="form-label">Masukkan Password</label>
+
+            <input
+                type="password"
+                name="password"
+                class="form-control"
+                placeholder="Enter-your-password"
+                autocomplete="new-password"
+            >
+        </div>
+
+        <button type="submit" class="btn btn-dark">
+            Analyze Password
+        </button>
+
+    </form>
+
+</div>
+
+<div class="card p-4 mt-4">
+
+    <h5 class="mb-3">Analysis Result</h5>
+
+    <p>Password Anda: {{ password }}</p>
+    <p>Panjang Password: {{ panjang }}</p>
+    <p>Total Skor: {{ skor }} / 5</p>
+    <p>Status Password: {{ status }}</p>
+
+</div>
+{% endblock %}
